@@ -167,3 +167,12 @@ textarea { resize: vertical; min-height: 130px; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- Added: section intro + process steps ---------- */
+.section-intro { color: var(--muted); max-width: 64ch; margin: -20px 0 40px; font-size: 1.05rem; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.steps li { padding-top: 22px; border-top: 1px solid var(--line); }
+.steps li p { color: var(--muted); font-size: .95rem; margin: 0; }
+.steps .num { margin-bottom: 14px; }
+@media (max-width: 900px) { .steps { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .steps { grid-template-columns: 1fr; } }
