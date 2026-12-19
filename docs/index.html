@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Kanaad | Quantum Software Solutions</title>
+  <meta name="description" content="Kanaad provides software solutions for quantum communication and quantum computing: QKD post-processing, channel simulation, post-quantum cryptography, QRNG testing and machine learning optimization.">
+  <meta name="theme-color" content="#0b0c0f">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <!-- Open Graph: controls the preview when the link is shared on LinkedIn/WhatsApp.
+       After you know your final URL, add og:url and og:image with full https:// addresses. -->
+  <meta property="og:title" content="Kanaad | Quantum Software Solutions">
+  <meta property="og:description" content="Software for quantum communication and quantum computing.">
+  <meta property="og:type" content="website">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Kanaad home">
+        <img src="assets/logo.png" alt="Kanaad" width="786" height="140">
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#vision">Vision</a>
+        <a href="#contact" class="nav-cta">Contact us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="eyebrow">Quantum communication &middot; Quantum computing</p>
+        <h1>Software for the quantum era.</h1>
+        <p class="lead">
+          Kanaad combines the laws of nature with computing to take humanity one step ahead
+          in the era of artificial intelligence.
+        </p>
+        <div class="actions">
+          <a href="#services" class="btn btn-primary">Our services</a>
+          <a href="#contact" class="btn btn-ghost">Contact us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Who we are</h2>
+        </div>
+        <div>
+          <p class="body-lg">
+            We provide software solutions for quantum communication and quantum computing,
+            supporting researchers, PhD scholars, institutions and organizations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section alt" id="services">
+      <div class="container">
+        <p class="eyebrow">Services</p>
+        <h2>Our services today</h2>
+
+        <div class="grid">
+          <article class="card">
+            <span class="num">01</span>
+            <h3>QKD Post-Processing</h3>
+            <p>Software and FPGA-based implementations of the full post-processing chain, including error correction, privacy amplification and authentication, for both prepare-and-measure and entanglement-based protocols.</p>
+          </article>
+
+          <article class="card">
+            <span class="num">02</span>
+            <h3>QKD Channel Simulation</h3>
+            <p>Simulation of quantum channels and protocol performance across a wide range of QKD protocols.</p>
+          </article>
+
+          <article class="card">
+            <span class="num">03</span>
+            <h3>Post-Quantum Cryptography</h3>
+            <p>Solutions and migration support for organizations transitioning to quantum-safe security in response to the threat from future quantum computers.</p>
+          </article>
+
+          <article class="card">
+            <span class="num">04</span>
+            <h3>QRNG Test Suite</h3>
+            <p>Statistical testing and validation of quantum random number generators.</p>
+          </article>
+
+          <article class="card">
+            <span class="num">05</span>
+            <h3>Machine Learning Optimization</h3>
+            <p>Optimization of machine learning models, including quantum machine learning approaches.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISION ============ -->
+    <section class="section" id="vision">
+      <div class="container">
+        <p class="eyebrow">Vision</p>
+        <h2>Our long-term vision</h2>
+
+        <div class="grid grid-2">
+          <article class="panel">
+            <h3>Quantum Computing</h3>
+            <p>To develop technologies for quantum simulation, optimization and quantum random number generation.</p>
+          </article>
+          <article class="panel">
+            <h3>Quantum Communication</h3>
+            <p>To build quantum-secure communication systems using photonics and the principles of quantum mechanics.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section alt" id="contact">
+      <div class="container two-col contact">
+
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Start a conversation</h2>
+          <p class="body">
+            Researchers and PhD scholars who need help turning a research idea into working
+            software are welcome to contact us. Reach out to discuss your project.
+          </p>
+
+          <dl class="details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:kanadquantum@gmail.com">kanadquantum@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Mobile</dt>
+              <dd><a href="tel:+919510414322">+91 95104 14322</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- The form. script.js sends it to your backend (Google Apps Script). -->
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required maxlength="100">
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required maxlength="150">
+          </div>
+
+          <div class="field">
+            <label for="organization">Institution / Organization <span class="opt">(optional)</span></label>
+            <input id="organization" name="organization" type="text" autocomplete="organization" maxlength="150">
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10" maxlength="3000"></textarea>
+          </div>
+
+          <!-- Honeypot: invisible to humans, bots fill it in. The backend discards such messages. -->
+          <div class="hp" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submit-btn">Send message</button>
+          <p class="status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Kanaad. All rights reserved.</span>
+      <span><a href="mailto:kanadquantum@gmail.com">kanadquantum@gmail.com</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
